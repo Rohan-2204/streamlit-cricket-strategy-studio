@@ -1,0 +1,11 @@
+[theme.dark] 
+
+font = 'cool-font'
+backgroundColor = '#0F1117'
+secondaryBackgroundColor = "#2f3547"
+
+
+
+[theme.dark.sidebar]
+
+backgroundColor = '#474a4b4d'

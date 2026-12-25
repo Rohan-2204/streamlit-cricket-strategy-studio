@@ -1,0 +1,165 @@
+﻿point_position,point_name,point_description,end,bowling_type,batting_style,x_coord,y_coord
+right,pitch,edge,batting,,right_handed,0,2012
+right,pitch,edge,batting,,right_handed,366,2012
+left,pitch,edge,bowler,,right_handed,0,0
+right,pitch,edge,bowler,,right_handed,366,0
+left,full length,length,batting,pace,right_handed,0,1862
+right,full length,length,batting,pace,right_handed,366,1862
+left,full length,length,bowling,pace,right_handed,0,1512
+right,full length,length,bowling,pace,right_handed,366,1512
+left,full length,length,batting,spin,right_handed,0,1862
+right,full length,length,batting,spin,right_handed,366,1862
+left,full length,length,bowling,spin,right_handed,0,1612
+right,full length,length,bowling,spin,right_handed,366,1612
+left,good length,length,batting,pace,right_handed,0,1512
+right,good length,length,batting,pace,right_handed,366,1312
+right,good length,length,batting,pace,right_handed,366,1512
+left,good length,length,bowling,pace,right_handed,0,1312
+left,good length,length,batting,spin,right_handed,0,1612
+right,good length,length,batting,spin,right_handed,366,1512
+right,good length,length,batting,spin,right_handed,366,1612
+left,good length,length,bowling,spin,right_handed,0,1512
+left,short,length,batting,pace,right_handed,0,912
+right,short,length,batting,pace,right_handed,366,912
+left,short,length,bowling,pace,right_handed,0,612
+right,short,length,bowling,pace,right_handed,366,612
+left,short,length,batting,spin,right_handed,0,1412
+right,short,length,batting,spin,right_handed,366,1412
+left,short,length,bowling,spin,right_handed,0,612
+right,short,length,bowling,spin,right_handed,366,612
+left,short of good length,length,batting,pace,right_handed,0,1312
+right,short of good length,length,batting,pace,right_handed,366,1312
+left,short of good length,length,bowling,pace,right_handed,0,912
+right,short of good length,length,bowling,pace,right_handed,366,912
+left,short of good length,length,batting,spin,right_handed,0,1512
+right,short of good length,length,batting,spin,right_handed,366,1512
+left,short of good length,length,bowling,spin,right_handed,0,1412
+right,short of good length,length,bowling,spin,right_handed,366,1412
+left,yorker,length,batting,pace,right_handed,0,2012
+right,yorker,length,batting,pace,right_handed,366,2012
+left,yorker,length,bowling,pace,right_handed,0,1862
+right,yorker,length,bowling,pace,right_handed,366,1862
+left,yorker,length,batting,spin,right_handed,0,2012
+right,yorker,length,batting,spin,right_handed,366,2012
+left,yorker,length,bowling,spin,right_handed,0,1862
+right,yorker,length,bowling,spin,right_handed,366,1862
+left,channel outside off,line,batting,,right_handed,146.71,2012
+right,channel outside off,line,batting,,right_handed,169.57,2012
+left,channel outside off,line,bowling,,right_handed,146.71,0
+right,channel outside off,line,bowling,,right_handed,169.57,0
+left,leg,line,batting,,right_handed,191.73,2012
+right,leg,line,batting,,right_handed,192.43,2012
+left,leg,line,bowling,,right_handed,191.73,0
+right,leg,line,bowling,,right_handed,192.43,0
+left,middle,line,batting,,right_handed,180.65,2012
+right,middle,line,batting,,right_handed,181.35,2012
+left,middle,line,bowling,,right_handed,180.65,0
+right,middle,line,bowling,,right_handed,181.35,0
+left,middle and leg,line,batting,,right_handed,181.35,2012
+right,middle and leg,line,batting,,right_handed,191.73,2012
+left,middle and leg,line,bowling,,right_handed,181.35,0
+right,middle and leg,line,bowling,,right_handed,191.73,0
+left,off and middle,line,batting,,right_handed,169.57,2012
+right,off and middle,line,batting,,right_handed,180.65,2012
+left,off and middle,line,bowling,,right_handed,169.57,0
+right,off and middle,line,bowling,,right_handed,180.65,0
+left,outside off,line,batting,,right_handed,51,2012
+right,outside off,line,batting,,right_handed,146.71,2012
+left,outside off,line,bowling,,right_handed,51,0
+right,outside off,line,bowling,,right_handed,146.71,0
+left,outside leg,line,batting,,right_handed,192.43,2012
+right,outside leg,line,batting,,right_handed,315,2012
+left,outside leg,line,bowling,,right_handed,192.43,0
+right,outside leg,line,bowling,,right_handed,315,0
+left,off wide line,markings,batting,,right_handed,51,2012
+right,leg wide line,markings,batting,,right_handed,315,2012
+left,off wide line,markings,bowler,,right_handed,51,0
+right,leg wide line,markings,bowler,,right_handed,315,0
+leg,leg stump,stumps,batting,,right_handed,192.43,2012
+leg,leg stump,stumps,bowler,,right_handed,192.43,0
+middle,middle stump,stumps,batting,,right_handed,181,2012
+middle,middle stump,stumps,bowler,,right_handed,181,0
+off,off stump,stumps,batting,,right_handed,169.57,2012
+off,off stump,stumps,bowler,,right_handed,169.57,0
+left,pitch,edge,batting,,left_handed,0,2012
+right,pitch,edge,batting,,left_handed,366,2012
+left,pitch,edge,bowler,,left_handed,0,0
+right,pitch,edge,bowler,,left_handed,366,0
+left,full length,length,batting,pace,left_handed,0,1862
+right,full length,length,batting,pace,left_handed,366,1862
+left,full length,length,bowling,pace,left_handed,0,1512
+right,full length,length,bowling,pace,left_handed,366,1512
+left,full length,length,batting,spin,left_handed,0,1862
+right,full length,length,batting,spin,left_handed,366,1862
+left,full length,length,bowling,spin,left_handed,0,1612
+right,full length,length,bowling,spin,left_handed,366,1612
+left,good length,length,batting,pace,left_handed,0,1512
+right,good length,length,batting,pace,left_handed,366,1312
+right,good length,length,batting,pace,left_handed,366,1512
+left,good length,length,bowling,pace,left_handed,0,1312
+left,good length,length,batting,spin,left_handed,0,1612
+right,good length,length,batting,spin,left_handed,366,1512
+right,good length,length,batting,spin,left_handed,366,1612
+left,good length,length,bowling,spin,left_handed,0,1512
+left,short,length,batting,pace,left_handed,0,912
+right,short,length,batting,pace,left_handed,366,912
+left,short,length,bowling,pace,left_handed,0,612
+right,short,length,bowling,pace,left_handed,366,612
+left,short,length,batting,spin,left_handed,0,1412
+right,short,length,batting,spin,left_handed,366,1412
+left,short,length,bowling,spin,left_handed,0,612
+right,short,length,bowling,spin,left_handed,366,612
+left,short of good length,length,batting,pace,left_handed,0,1312
+right,short of good length,length,batting,pace,left_handed,366,1312
+left,short of good length,length,bowling,pace,left_handed,0,912
+right,short of good length,length,bowling,pace,left_handed,366,912
+left,short of good length,length,batting,spin,left_handed,0,1512
+right,short of good length,length,batting,spin,left_handed,366,1512
+left,short of good length,length,bowling,spin,left_handed,0,1412
+right,short of good length,length,bowling,spin,left_handed,366,1412
+left,yorker,length,batting,pace,left_handed,0,2012
+right,yorker,length,batting,pace,left_handed,366,2012
+left,yorker,length,bowling,pace,left_handed,0,1862
+right,yorker,length,bowling,pace,left_handed,366,1862
+left,yorker,length,batting,spin,left_handed,0,2012
+right,yorker,length,batting,spin,left_handed,366,2012
+left,yorker,length,bowling,spin,left_handed,0,1862
+right,yorker,length,bowling,spin,left_handed,366,1862
+right,channel outside off,line,batting,,left_handed,219.29,2012
+left,channel outside off,line,batting,,left_handed,196.43,2012
+right,channel outside off,line,bowling,,left_handed,219.29,0
+left,channel outside off,line,bowling,,left_handed,196.43,0
+right,leg,line,batting,,left_handed,174.27,2012
+left,leg,line,batting,,left_handed,173.57,2012
+right,leg,line,bowling,,left_handed,174.27,0
+left,leg,line,bowling,,left_handed,173.57,0
+right,middle,line,batting,,left_handed,185.35,2012
+left,middle,line,batting,,left_handed,184.65,2012
+right,middle,line,bowling,,left_handed,185.35,0
+left,middle,line,bowling,,left_handed,184.65,0
+right,middle and leg,line,batting,,left_handed,184.65,2012
+left,middle and leg,line,batting,,left_handed,174.27,2012
+right,middle and leg,line,bowling,,left_handed,184.65,0
+left,middle and leg,line,bowling,,left_handed,174.27,0
+right,off and middle,line,batting,,left_handed,196.43,2012
+left,off and middle,line,batting,,left_handed,185.35,2012
+right,off and middle,line,bowling,,left_handed,196.43,0
+left,off and middle,line,bowling,,left_handed,185.35,0
+right,outside off,line,batting,,left_handed,315,2012
+left,outside off,line,batting,,left_handed,219.29,2012
+right,outside off,line,bowling,,left_handed,315,0
+left,outside off,line,bowling,,left_handed,219.29,0
+right,outside leg,line,batting,,left_handed,192.43,2012
+left,outside leg,line,batting,,left_handed,315,2012
+right,outside leg,line,bowling,,left_handed,192.43,0
+left,outside leg,line,bowling,,left_handed,315,0
+left,off wide line,markings,batting,,left_handed,51,2012
+right,leg wide line,markings,batting,,left_handed,315,2012
+left,off wide line,markings,bowler,,left_handed,51,0
+right,leg wide line,markings,bowler,,left_handed,315,0
+off,off stump,stumps,batting,,left_handed,192.43,2012
+off,off stump,stumps,bowler,,left_handed,192.43,0
+middle,middle stump,stumps,batting,,left_handed,181,2012
+middle,middle stump,stumps,bowler,,left_handed,181,0
+leg,leg stump,stumps,batting,,left_handed,169.57,2012
+leg,leg stump,stumps,bowler,,left_handed,169.57,0
